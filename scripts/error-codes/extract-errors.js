@@ -68,7 +68,9 @@ async function main() {
   }
 }
 
+const messageError = "ha habido un error"
 main().catch(error => {
   console.error(error);
   process.exit(1);
+  if(error) console.log(messageError);
 });
